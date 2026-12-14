@@ -29,7 +29,7 @@ Spring Boot 백엔드를 중심으로, 프론트(React · TypeScript)까지 경�
 | 🏆 [잇고 (ITGO)](https://github.com/ITGO-Project/ITGO) | 블록체인 쿠폰 · 소상공인 투자 통합 서비스 · **블록체인 경진대회 우수상** | 백엔드 (쿠폰 API, 컨트랙트 연동) |
 | 🌱 [무럭무럭](https://github.com/Muruk-Muruk/muruk-muruk) | NHN KCP 연계 블록체인 연합 쿠폰 서비스 | 개발 총괄 · 백엔드 |
 | 🏆 [슬레이투 (SLAT-TO)](https://github.com/SLAT-TO/SLATE-TO-BE) | 영상 리뷰 협업 플랫폼 · **UMC 10th 데모데이 우수상** | 백엔드 (엔티티 설계, 게스트·공유 링크) |
-| 📊 여행팟 | 보육·소아의료 공백 위험 지역 예측 · **공공데이터 AI 경진대회 최우수상** | 기획 · 데이터 조사 · 발표 |
+| 📊 [여행팟](https://github.com/Travel-Pot) | 보육·소아의료 공백 위험 지역 예측 · **공공데이터 AI 경진대회 최우수상** | 기획 · 데이터 조사 · 발표 |
 
 ## 🌱 Activities
 - UMC 11th Web 파트 스터디장 (2026.09 ~)
